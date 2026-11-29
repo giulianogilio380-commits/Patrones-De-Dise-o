@@ -30,3 +30,8 @@ Practicar y comprender la implementación de diferentes patrones de diseño medi
 **Total:** 60 ejercicios
 
 **Lenguaje:** Java
+
+**Alumno:** Giuliano Gilio
+
+**Comision:** A
+

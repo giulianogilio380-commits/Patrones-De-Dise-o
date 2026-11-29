@@ -1,0 +1,10 @@
+ private static BaseDeDatos instance;
+
+    private BaseDeDatos(){}
+
+    public static BaseDeDatos getInstance() {
+        if (instance == null){
+            instance = new BaseDeDatos();
+        }
+        return instance;
+    }
